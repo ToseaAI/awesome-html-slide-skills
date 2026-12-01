@@ -433,7 +433,28 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 20. [edu-ai-builders/visual-cognition-slides](https://github.com/edu-ai-builders/visual-cognition-slides) · ⭐ 89
+#### 20. [Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD) · ⭐ 90
+
+> HTML-in-PPT AI agent skill：网页直接在 PowerPoint 幻灯片放映里运行（Claude Code · Codex · Gemini CLI）。
+
+<p align="center">
+  <a href="https://github.com/Krocean/PPHTML-BD"><img src="https://raw.githubusercontent.com/Krocean/PPHTML-BD/main/assets/demo.gif" width="720" alt="HTML 页面在 PowerPoint 幻灯片放映中实时运行"/></a>
+  <br><sub>真实的 PowerPoint 放映录屏——每一页都是实时运行的网页。</sub>
+</p>
+
+和「HTML 导出 PPTX」正好相反：Agent 把每一页写成 HTML 页面，Skill 把这些页面打包进一个 `.pptm`，在 PowerPoint 幻灯片放映里实时运行——滚动、动画、Canvas / WebGL、输入框都可以。同时生成单文件网页版（`.html`），用于宏被禁用的环境。
+
+- **23 个示例页面、17 套主题、5 套流程**（融资路演、季度汇报、产品发布、工作汇报、会议）。
+- **一个文件，Windows 和 Mac 通用**——Windows 上由一小段宏托管 Edge WebView2；PowerPoint for Mac 上以 Microsoft 365 交互内容运行（不需要宏）。
+- **照着参考做设计**——从网址、HTML、PPT 或图片读出颜色、字体和形状，生成主题和 `design.md`。
+- **PPT 转网页**——把已有的 `.pptx` 转成单文件 `.html`。
+- **每次构建后自动检查**——在隐藏的 PowerPoint 里跑一遍真实放映，逐页报告错误。
+
+安装：`npx skills add Krocean/PPHTML-BD`，或在 Claude Code 里 `/plugin install ppt-html --marketplace Krocean/PPHTML-BD`。制作需要装有桌面版 PowerPoint 的 Windows，或 Mac 上的 Python 3.9+。
+
+---
+
+#### 21. [edu-ai-builders/visual-cognition-slides](https://github.com/edu-ai-builders/visual-cognition-slides) · ⭐ 89
 
 > 基于认知科学与教学设计的 HTML slides 生成工具。面向教师、研究者与内容创作者，输出针对知识留存优化的演示文稿。
 
@@ -446,7 +467,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 21. [UniUni2000/slideblocks-skill](https://github.com/UniUni2000/slideblocks-skill) · ⭐ 81
+#### 22. [UniUni2000/slideblocks-skill](https://github.com/UniUni2000/slideblocks-skill) · ⭐ 81
 
 > SlideBlocks agent skill for creating and improving Slidev presentations.
 
@@ -460,7 +481,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 22. [Jane-xiaoer/paper-collage-ppt](https://github.com/Jane-xiaoer/paper-collage-ppt) · ⭐ 68
+#### 23. [Jane-xiaoer/paper-collage-ppt](https://github.com/Jane-xiaoer/paper-collage-ppt) · ⭐ 68
 
 > 把一份大纲变成有完整视觉语言的网页 PPT。
 
@@ -472,7 +493,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 23. [zuiho-kai/huawei-style-ppt-skill](https://github.com/zuiho-kai/huawei-style-ppt-skill) · ⭐ 66
+#### 24. [zuiho-kai/huawei-style-ppt-skill](https://github.com/zuiho-kai/huawei-style-ppt-skill) · ⭐ 66
 
 > 华为风格 PPT Skill — 高密度信息 PPT 制作工作流。
 
@@ -484,7 +505,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 24. [arifszn/slide-wright](https://github.com/arifszn/slide-wright) · ⭐ 66
+#### 25. [arifszn/slide-wright](https://github.com/arifszn/slide-wright) · ⭐ 66
 
 > Make a presentation with your coding agent. Preview two slides, approve, then build and export to PowerPoint or PDF.
 
@@ -496,7 +517,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 25. [WayneZhon/KingDee-PPT-Skill](https://github.com/WayneZhon/KingDee-PPT-Skill) · ⭐ 59
+#### 26. [WayneZhon/KingDee-PPT-Skill](https://github.com/WayneZhon/KingDee-PPT-Skill) · ⭐ 59
 
 > 将文字、大纲、文档一键转换为金蝶官方风格 .pptx 或交互式 HTML 幻灯片。
 
@@ -504,7 +525,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 26. [kaisersong/slide-creator](https://github.com/kaisersong/slide-creator) · ⭐ 57
+#### 27. [kaisersong/slide-creator](https://github.com/kaisersong/slide-creator) · ⭐ 57
 
 > A skill for Claude Code and OpenClaw that generates stunning, zero-dependency HTML presentations.
 
@@ -523,7 +544,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 27. [codesstar/next-slide](https://github.com/codesstar/next-slide) · ⭐ 55
+#### 28. [codesstar/next-slide](https://github.com/codesstar/next-slide) · ⭐ 55
 
 > 你的下个 slide，何必是 PPT — AI-powered HTML presentations. 26+ styles, zero dependencies, bilingual.
 
@@ -541,7 +562,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 28. [RinDig/lecture-deck-skill](https://github.com/RinDig/lecture-deck-skill) · ⭐ 51
+#### 29. [RinDig/lecture-deck-skill](https://github.com/RinDig/lecture-deck-skill) · ⭐ 51
 
 > Build animated, themed HTML lecture and workshop decks from a storyboard. A Claude skill plus a Python kit with three themes.
 
@@ -553,7 +574,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 29. [patrick-fu/frontend-harness-slides](https://github.com/patrick-fu/frontend-harness-slides) · ⭐ 45
+#### 30. [patrick-fu/frontend-harness-slides](https://github.com/patrick-fu/frontend-harness-slides) · ⭐ 45
 
 > Build slide decks as a harness-guarded engineering project — robust, maintainable, and hard to break. A step up from single-file HTML slides.
 
@@ -568,7 +589,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 30. [FeeiCN/slide-writer](https://github.com/FeeiCN/slide-writer) · ⭐ 44
+#### 31. [FeeiCN/slide-writer](https://github.com/FeeiCN/slide-writer) · ⭐ 44
 
 > A slide-writing skill for generating enterprise HTML presentations from ideas, outlines, documents, and speech drafts.
 
@@ -583,7 +604,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 31. [Phlegonlabs/Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design) · ⭐ 42
+#### 32. [Phlegonlabs/Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design) · ⭐ 42
 
 > A presentation-design skill for Codex and Claude Code that turns page-structured Markdown into styled 1600x900 HTML slides, PNG renders, and exportable PPTX decks.
 
@@ -600,7 +621,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 32. [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) · ⭐ 33
+#### 33. [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) · ⭐ 33
 
 > 50,000+ unique HTML presentation designs. Zero dependencies. Anti-AI-slop. A Claude Code skill.
 
@@ -617,7 +638,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 33. [jxshow/Jingge-PPT-skill](https://github.com/jxshow/Jingge-PPT-skill) · ⭐ 25
+#### 34. [jxshow/Jingge-PPT-skill](https://github.com/jxshow/Jingge-PPT-skill) · ⭐ 25
 
 > 鲸格PPT：17种视觉风格，可编辑HTML演示文稿、汇报、讲堂与发布模板。
 
@@ -653,8 +674,8 @@ HTML 更适合创作，但很多 deck 最终要交给只用 PowerPoint 的人—
 - [dashi-ppt-skill](#5-chuspeeismdashi-ppt-skill---10258) — 在浏览器编辑器里一键导出可编辑 PPTX。
 - [huashu-design](#3-alchaincyfhuashu-design---28440) — HTML deck + 保留文本框的可编辑 PPTX。
 - [ppt-agent-workflow-san](#10-mucsbrppt-agent-workflow-san---652) — 独立的 `html-slide-to-pptx/` 阶段，处理结构化 HTML slide。
-- [paper-collage-ppt](#22-jane-xiaoerpaper-collage-ppt---68) — 各风格自带导出脚本，保留真文本框。
-- [slide-wright](#24-arifsznslide-wright---66) — 文字和演讲备注可编辑；形状、图表和图片烘焙进每页背景。
+- [paper-collage-ppt](#23-jane-xiaoerpaper-collage-ppt---68) — 各风格自带导出脚本，保留真文本框。
+- [slide-wright](#25-arifsznslide-wright---66) — 文字和演讲备注可编辑；形状、图表和图片烘焙进每页背景。
 
 **转换已有的 HTML deck**
 
