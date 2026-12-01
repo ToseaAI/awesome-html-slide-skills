@@ -431,7 +431,28 @@ Smaller star counts, but several of these are the *best* option for their niche 
 
 ---
 
-#### 20. [edu-ai-builders/visual-cognition-slides](https://github.com/edu-ai-builders/visual-cognition-slides) · ⭐ 89
+#### 20. [Krocean/PPHTML-BD](https://github.com/Krocean/PPHTML-BD) · ⭐ 90
+
+> HTML-in-PPT AI agent skill: live web pages inside PowerPoint slide shows (Claude Code · Codex · Gemini CLI).
+
+<p align="center">
+  <a href="https://github.com/Krocean/PPHTML-BD"><img src="https://raw.githubusercontent.com/Krocean/PPHTML-BD/main/assets/demo.gif" width="720" alt="HTML pages running live inside a PowerPoint slide show"/></a>
+  <br><sub>A real PowerPoint slide show recording — every slide is a live web page.</sub>
+</p>
+
+The inverse of an HTML-to-PPTX exporter: the agent writes each slide as an HTML page, and the skill packs the pages into one `.pptm` that runs them live inside the PowerPoint slide show — scrolling, animation, canvas / WebGL and inputs included. A single-file web version (`.html`) is built alongside for places where macros are blocked.
+
+- **23 example pages, 17 themes, 5 deck sequences** (pitch, quarterly review, product launch, status report, meeting).
+- **One file for Windows and Mac** — hosted by Edge WebView2 through a small macro on Windows, and as Microsoft 365 interactive content (no macro) on PowerPoint for Mac.
+- **Design from a reference** — reads colours, fonts and shapes from a URL, HTML, PPT or picture into a theme and a `design.md`.
+- **PPT to web** — converts an existing `.pptx` into a single `.html` deck.
+- **Checked after every build** — a hidden PowerPoint runs the real slide show and reports errors per slide.
+
+Install: `npx skills add Krocean/PPHTML-BD`, or `/plugin install ppt-html --marketplace Krocean/PPHTML-BD` in Claude Code. Building needs Windows with desktop PowerPoint, or Python 3.9+ on a Mac.
+
+---
+
+#### 21. [edu-ai-builders/visual-cognition-slides](https://github.com/edu-ai-builders/visual-cognition-slides) · ⭐ 89
 
 > An HTML slide design skill grounded in cognitive science and instructional design. Outputs presentation decks optimized for knowledge retention.
 
@@ -442,7 +463,7 @@ Every decision — narrative structure, per-slide layout, animation choice — a
 
 ---
 
-#### 21. [UniUni2000/slideblocks-skill](https://github.com/UniUni2000/slideblocks-skill) · ⭐ 81
+#### 22. [UniUni2000/slideblocks-skill](https://github.com/UniUni2000/slideblocks-skill) · ⭐ 81
 
 > SlideBlocks agent skill for creating and improving Slidev presentations.
 
@@ -456,7 +477,7 @@ Install: `npx skills add UniUni2000/slideblocks-skill`.
 
 ---
 
-#### 22. [Jane-xiaoer/paper-collage-ppt](https://github.com/Jane-xiaoer/paper-collage-ppt) · ⭐ 68
+#### 23. [Jane-xiaoer/paper-collage-ppt](https://github.com/Jane-xiaoer/paper-collage-ppt) · ⭐ 68
 
 > An agent skill by Xiaoer (小耳) for creating expressive HTML presentation decks in multiple visual styles.
 
@@ -468,7 +489,7 @@ Started as a paper-cut collage style (小耳剪纸风) and now ships a small sty
 
 ---
 
-#### 23. [zuiho-kai/huawei-style-ppt-skill](https://github.com/zuiho-kai/huawei-style-ppt-skill) · ⭐ 66
+#### 24. [zuiho-kai/huawei-style-ppt-skill](https://github.com/zuiho-kai/huawei-style-ppt-skill) · ⭐ 66
 
 > 华为风格 PPT Skill — high-density information PPT workflow.
 
@@ -480,7 +501,7 @@ End-to-end workflow specifically tuned for Huawei-style strategy pages, architec
 
 ---
 
-#### 24. [arifszn/slide-wright](https://github.com/arifszn/slide-wright) · ⭐ 66
+#### 25. [arifszn/slide-wright](https://github.com/arifszn/slide-wright) · ⭐ 66
 
 > Make a presentation with your coding agent. Preview two slides, approve, then build and export to PowerPoint or PDF.
 
@@ -492,7 +513,7 @@ A preview-first loop: from a topic, rough notes or an outline it generates a cus
 
 ---
 
-#### 25. [WayneZhon/KingDee-PPT-Skill](https://github.com/WayneZhon/KingDee-PPT-Skill) · ⭐ 59
+#### 26. [WayneZhon/KingDee-PPT-Skill](https://github.com/WayneZhon/KingDee-PPT-Skill) · ⭐ 59
 
 > 将文字、大纲、文档一键转换为金蝶官方风格 .pptx 或交互式 HTML 幻灯片。
 
@@ -500,7 +521,7 @@ Fully reproduces the 2026 official Kingdee International template design languag
 
 ---
 
-#### 26. [kaisersong/slide-creator](https://github.com/kaisersong/slide-creator) · ⭐ 57
+#### 27. [kaisersong/slide-creator](https://github.com/kaisersong/slide-creator) · ⭐ 57
 
 > A skill for Claude Code and OpenClaw that generates stunning, zero-dependency HTML presentations.
 
@@ -519,7 +540,7 @@ Fully reproduces the 2026 official Kingdee International template design languag
 
 ---
 
-#### 27. [codesstar/next-slide](https://github.com/codesstar/next-slide) · ⭐ 55
+#### 28. [codesstar/next-slide](https://github.com/codesstar/next-slide) · ⭐ 55
 
 > 你的下个 slide，何必是 PPT — AI-powered HTML presentations. 26+ styles, zero dependencies, bilingual. Works with Claude Code & OpenClaw, Hermes Agent.
 
@@ -537,7 +558,7 @@ Each style is a complete design system: curated typography, color palette, layou
 
 ---
 
-#### 28. [RinDig/lecture-deck-skill](https://github.com/RinDig/lecture-deck-skill) · ⭐ 51
+#### 29. [RinDig/lecture-deck-skill](https://github.com/RinDig/lecture-deck-skill) · ⭐ 51
 
 > Build animated, themed HTML lecture and workshop decks from a storyboard. A Claude skill plus a Python kit with three themes.
 
@@ -549,7 +570,7 @@ Designed for live teaching sessions (in a room or on Zoom) with breakouts and sc
 
 ---
 
-#### 29. [patrick-fu/frontend-harness-slides](https://github.com/patrick-fu/frontend-harness-slides) · ⭐ 45
+#### 30. [patrick-fu/frontend-harness-slides](https://github.com/patrick-fu/frontend-harness-slides) · ⭐ 45
 
 > Build slide decks as a harness-guarded engineering project — robust, maintainable, and hard to break. A step up from single-file HTML slides.
 
@@ -564,7 +585,7 @@ Install: `npx skills add patrick-fu/frontend-harness-slides -g`.
 
 ---
 
-#### 30. [FeeiCN/slide-writer](https://github.com/FeeiCN/slide-writer) · ⭐ 44
+#### 31. [FeeiCN/slide-writer](https://github.com/FeeiCN/slide-writer) · ⭐ 44
 
 > A slide-writing skill that generates enterprise HTML presentations from ideas, outlines, documents, and speech drafts.
 
@@ -579,7 +600,7 @@ Install: `npx skills add patrick-fu/frontend-harness-slides -g`.
 
 ---
 
-#### 31. [Phlegonlabs/Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design) · ⭐ 42
+#### 32. [Phlegonlabs/Powerpoint-fancy-design](https://github.com/Phlegonlabs/Powerpoint-fancy-design) · ⭐ 42
 
 > A presentation-design skill for Codex and Claude Code that turns page-structured Markdown into styled 1600x900 HTML slides, PNG renders, and exportable PPTX decks.
 
@@ -596,7 +617,7 @@ Install: `npx skills add patrick-fu/frontend-harness-slides -g`.
 
 ---
 
-#### 32. [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) · ⭐ 33
+#### 33. [nghiahsgs/skills-slides](https://github.com/nghiahsgs/skills-slides) · ⭐ 33
 
 > 50,000+ unique HTML presentation designs. Zero dependencies. Anti-AI-slop. A Claude Code skill.
 
@@ -613,7 +634,7 @@ Fights AI-generated mediocrity with a **token-based design system** and a strict
 
 ---
 
-#### 33. [jxshow/Jingge-PPT-skill](https://github.com/jxshow/Jingge-PPT-skill) · ⭐ 25
+#### 34. [jxshow/Jingge-PPT-skill](https://github.com/jxshow/Jingge-PPT-skill) · ⭐ 25
 
 > 鲸格PPT：17种视觉风格，可编辑HTML演示文稿、汇报、讲堂与发布模板。 — 17 visual styles; editable HTML decks and templates for reports, lectures and launches.
 
@@ -649,8 +670,8 @@ HTML is the better authoring format, but many decks end up with someone who only
 - [dashi-ppt-skill](#5-chuspeeismdashi-ppt-skill---10258) — one-click editable PPTX from its in-browser editor.
 - [huashu-design](#3-alchaincyfhuashu-design---28440) — HTML deck plus an editable PPTX with text frames preserved.
 - [ppt-agent-workflow-san](#10-mucsbrppt-agent-workflow-san---652) — a separate `html-slide-to-pptx/` stage for structured HTML slides.
-- [paper-collage-ppt](#22-jane-xiaoerpaper-collage-ppt---68) — per-style export scripts that keep real text boxes.
-- [slide-wright](#24-arifsznslide-wright---66) — editable text and speaker notes; shapes, charts and images baked into each slide's background.
+- [paper-collage-ppt](#23-jane-xiaoerpaper-collage-ppt---68) — per-style export scripts that keep real text boxes.
+- [slide-wright](#25-arifsznslide-wright---66) — editable text and speaker notes; shapes, charts and images baked into each slide's background.
 
 **Converting an existing HTML deck**
 
