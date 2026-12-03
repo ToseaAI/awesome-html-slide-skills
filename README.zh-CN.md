@@ -641,6 +641,21 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
+#### 34. [purewater2011/skillloom-skills](https://github.com/purewater2011/skillloom-skills) · ⭐ 1
+
+> 33 free agent skills for Claude Code, Codex and Cursor: slide decks, landing pages and short motion clips.
+
+33 个技能中有 14 个是 HTML 演示文稿技能，各有独立的视觉风格；其余是网页（12 个）和动效短片（7 个）。每个技能都是一个文件夹，含 `SKILL.md` 及其参考资料，全部在本地渲染。MIT 许可。
+
+**仓库中的演示文稿技能**：
+
+- 高管汇报与战略 — `sl-consulting-storyline-deck`、`sl-cobalt-system-deck`、`sl-ochre-editorial-deck`、`sl-field-notes-deck`、`sl-sky-glass-deck`、`sl-inclusive-cutpaper-deck`。
+- 产品与品牌 — `sl-editable-visual-deck`、`sl-brand-story-deck`。
+- 演讲、教学与活动 — `sl-research-talk-deck`、`sl-learning-loop-deck`、`sl-yellow-sketchnote-deck`、`sl-confetti-gathering-deck`。
+- 研究与编辑 — `sl-article-brief-deck`、`sl-atmospheric-cinematic-svg-deck`。
+
+---
+
 ## 导出为可编辑 PowerPoint
 
 HTML 更适合创作，但很多 deck 最终要交给只用 PowerPoint 的人——想自己改数字的客户、只收 `.pptx` 的会议或评审、模板都放在 Office 里的团队。「导出 PPTX」可能对应两种很不一样的文件，选工具前先确认它产出的是哪一种：

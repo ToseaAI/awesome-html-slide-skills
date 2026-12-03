@@ -637,6 +637,21 @@ Fights AI-generated mediocrity with a **token-based design system** and a strict
 
 ---
 
+#### 34. [purewater2011/skillloom-skills](https://github.com/purewater2011/skillloom-skills) · ⭐ 1
+
+> 33 free agent skills for Claude Code, Codex and Cursor: slide decks, landing pages and short motion clips.
+
+14 of the 33 skills are HTML slide-deck skills, each with its own visual style; the rest are web pages (12) and motion clips (7). Every skill is a folder with a `SKILL.md` plus its references, and everything renders locally. MIT licensed.
+
+**Slide-deck skills in the repo**:
+
+- Executive reporting and strategy — `sl-consulting-storyline-deck`, `sl-cobalt-system-deck`, `sl-ochre-editorial-deck`, `sl-field-notes-deck`, `sl-sky-glass-deck`, `sl-inclusive-cutpaper-deck`.
+- Product and brand — `sl-editable-visual-deck`, `sl-brand-story-deck`.
+- Talks, teaching and events — `sl-research-talk-deck`, `sl-learning-loop-deck`, `sl-yellow-sketchnote-deck`, `sl-confetti-gathering-deck`.
+- Research and editorial — `sl-article-brief-deck`, `sl-atmospheric-cinematic-svg-deck`.
+
+---
+
 ## Export to editable PowerPoint (PPTX)
 
 HTML is the better authoring format, but many decks end up with someone who only works in PowerPoint — a client who wants to change the numbers, an event that only accepts `.pptx` uploads, a team whose templates live in Office. "Export to PPTX" can mean two quite different files, so check which one a tool produces:
