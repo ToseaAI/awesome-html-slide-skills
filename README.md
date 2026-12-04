@@ -637,7 +637,7 @@ Fights AI-generated mediocrity with a **token-based design system** and a strict
 
 ---
 
-#### 34. [purewater2011/skillloom-skills](https://github.com/purewater2011/skillloom-skills) · ⭐ 1
+#### 34. [skillloomhq/skillloom-skills](https://github.com/skillloomhq/skillloom-skills) · ⭐ 1
 
 > 33 free agent skills for Claude Code, Codex and Cursor: slide decks, landing pages and short motion clips.
 

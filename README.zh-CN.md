@@ -641,7 +641,7 @@ AI 原生的 PowerPoint 设计系统——67 layouts · Harness Engineering · B
 
 ---
 
-#### 34. [purewater2011/skillloom-skills](https://github.com/purewater2011/skillloom-skills) · ⭐ 1
+#### 34. [skillloomhq/skillloom-skills](https://github.com/skillloomhq/skillloom-skills) · ⭐ 1
 
 > 33 free agent skills for Claude Code, Codex and Cursor: slide decks, landing pages and short motion clips.
 
